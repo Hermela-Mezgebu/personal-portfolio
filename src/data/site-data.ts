@@ -35,6 +35,7 @@ export interface Experience {
   title: string;
   company: string;
   period: string;
+  context: string;
   description: string[];
 }
 
@@ -54,7 +55,7 @@ export interface SocialLink {
 export const siteConfig = {
   name: "Hermela Mezgebu",
   initials: "HM",
-  title: "Frontend Developer & UI/UX Designer",
+  title: "Full Stack Developer & UI/UX Designer",
   tagline: "Building Digital Experiences That Matter",
   description:
     "Crafting modern web experiences through clean code, thoughtful design, and user-centered solutions.",
@@ -103,6 +104,32 @@ export const skills: Skill[] = [
 ];
 
 export const projects: Project[] = [
+    {
+    title: "GUZOET – Ethiopian Intercity Transport Booking Platform",
+    description:
+      "An Ethiopian intercity transport booking platform designed to help travelers explore routes and book bus or rail seats, with transport operator options and charter booking levels. Developed as an INSA Summer Camp project.",
+    image: "/projects/guzoet.png",
+    technologies: ["React", "Laravel", "PostgreSQL"],
+    liveUrl: "",
+    githubUrl: "https://github.com/Hermela-Mezgebu/GuzoET",
+  },
+
+{
+  title: "Escrow ET – Ethiopian Escrow Payment Platform",
+  description:
+    "An API-driven escrow payment platform designed to build trust in Ethiopian e-commerce by protecting buyer-seller transactions. Developed as part of INSA Cyber Talent Center Summer Camp, Group 6, featuring Chapa sandbox payment integration, QR/PIN delivery verification, double-entry ledger, and dispute resolution.",
+  image: "/projects/escrow-et.png",
+  technologies: [
+    "React",
+    "Django REST Framework",
+    "Flutter",
+    "Chapa API",
+    "SQLite"
+  ],
+  liveUrl: "",
+  githubUrl: "",
+},
+
   {
     title: "Billboard Advertisement Booking Platform",
     description:
@@ -175,48 +202,41 @@ export const projects: Project[] = [
 ];
 
 export const experiences: Experience[] = [
+
   {
-    title: "Frontend Developer",
-    company: "Freelance / Projects",
-    period: "2024 - Present",
+    title: "Backend Developer (Team Contributor)",
+    company: "INSA Cyber Talent Center – Summer Camp, Group 6",
+    period: "2026",
+    context: "Collaborative Software Development Project",
     description: [
-      "Built responsive web applications using React, Next.js, and TypeScript",
-      "Developed full-stack projects integrating REST APIs and databases",
-      "Collaborated with clients to translate requirements into technical solutions",
-      "Implemented modern UI/UX principles across multiple projects",
+      "Participated in the development of Escrow ET, an API-driven escrow payment platform designed to build trust in Ethiopian e-commerce.",
+      "Contributed to both backend and frontend development, alongside system design and architecture.",
+      "Collaborated with a multidisciplinary team to develop features including escrow-based payments, QR/PIN delivery verification, transaction tracking, and dispute resolution.",
+      "Worked on a sandbox-based payment solution integrating Chapa, with a double-entry ledger for auditable transaction records."
+    ],
+  },
+
+  {
+    title: "Full-Stack Development Intern",
+    company: "Ewenet Communication PLC",
+    period: "2026",
+    context: "Internal company projects",
+    description: [
+      "Contributed to the development of internal company projects, including a Billboard Rental Management Platform and a Restaurant Reservation System.",
+      "Worked across frontend and backend development as part of the project team.",
+      "The projects are presented as working demos; they are not described as commercially sold or used by external customers.",
     ],
   },
   {
-    title: "UI/UX Designer",
-    company: "Freelance Design",
-    period: "2023 - Present",
+    title: "Frontend Development Intern",
+    company: "Syntax Solutions PLC",
+    period: "2026",
+    context: "Client project",
     description: [
-      "Conducted user research and created wireframes for web applications",
-      "Designed intuitive interfaces using Figma with focus on accessibility",
-      "Created interactive prototypes for client presentations",
-      "Developed design systems ensuring consistent brand experiences",
+      "Contributed to frontend development for a client project during the internship.",
+      "Worked on implementing the user-facing interface as part of the development work.",
     ],
   },
-{
-  title: "Full-Stack Development Intern",
-  company: "Ewenet Communication PLC",
-  period: "2026",
-  description: [
-    "Built and maintained web application features across both frontend and backend systems.",
-    "Worked with APIs, databases, and authentication systems to deliver seamless user experiences.",
-    "Collaborated within an agile team environment, contributing to code quality, testing, and performance improvements.",
-  ],
-},
-{
-  title: "Frontend Development Intern",
-  company: "Syntax Solution PLC",
-  period: "2026",
-  description: [
-    "Designed and implemented responsive user interfaces with a focus on usability and accessibility.",
-    "Translated UI/UX designs into interactive, high-performance web applications.",
-    "Improved user experience through performance optimization, bug fixing, and continuous collaboration with the development team.",
-  ],
-},
 ];
 
 export const education: Education[] = [

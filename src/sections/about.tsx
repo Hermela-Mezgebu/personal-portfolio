@@ -25,7 +25,7 @@ export function AboutSection() {
               <span className="text-teal">Creating Impact</span>
             </h2>
             <p className="text-body leading-relaxed">
-              I am a passionate Frontend Developer and UI/UX Designer dedicated
+              I am a passionate Full Stack Developer and UI/UX Designer dedicated
               to creating intuitive, accessible, and visually engaging digital
               experiences. I enjoy transforming ideas into responsive
               applications that solve real-world problems through thoughtful
