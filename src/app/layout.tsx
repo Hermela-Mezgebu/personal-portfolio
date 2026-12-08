@@ -7,11 +7,11 @@ import { ScrollToTop } from "@/components/scroll-to-top";
 import { LoadingScreen } from "@/components/loading-screen";
 
 export const metadata: Metadata = {
-  title: "Hermela Mezgebu | Frontend Developer & UI/UX Designer",
+  title: "Hermela Mezgebu | Full Stack Developer & UI/UX Designer",
   description:
-    "Crafting modern web experiences through clean code, thoughtful design, and user-centered solutions. Portfolio of Hermela Mezgebu - Frontend Developer & UI/UX Designer.",
+    "Crafting modern web experiences through clean code, thoughtful design, and user-centered solutions. Portfolio of Hermela Mezgebu - Full Stack Developer & UI/UX Designer.",
   keywords: [
-    "Frontend Developer",
+    "Full Stack Developer",
     "React Developer",
     "UI UX Designer",
     "Next.js Developer",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Hermela Mezgebu" }],
   openGraph: {
-    title: "Hermela Mezgebu | Frontend Developer & UI/UX Designer",
+    title: "Hermela Mezgebu | Full Stack Developer & UI/UX Designer",
     description:
       "Building Digital Experiences That Matter. Portfolio showcasing web development and design projects.",
     type: "website",
