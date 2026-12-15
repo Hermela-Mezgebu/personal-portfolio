@@ -110,7 +110,7 @@ export const projects: Project[] = [
       "An Ethiopian intercity transport booking platform designed to help travelers explore routes and book bus or rail seats, with transport operator options and charter booking levels. Developed as an INSA Summer Camp project.",
     image: "/projects/guzoet.png",
     technologies: ["React", "Laravel", "PostgreSQL"],
-    liveUrl: "",
+    liveUrl: "https://guzo-et-1mry.vercel.app/",
     githubUrl: "https://github.com/Hermela-Mezgebu/GuzoET",
   },
 
@@ -126,8 +126,8 @@ export const projects: Project[] = [
     "Chapa API",
     "SQLite"
   ],
-  liveUrl: "",
-  githubUrl: "",
+  liveUrl: "https://github.com/sudik2005/Escrow-ET",
+  githubUrl: "https://github.com/sudik2005/Escrow-ET",
 },
 
   {
@@ -137,7 +137,7 @@ export const projects: Project[] = [
     image: "/projects/billboard.png",
     technologies: ["Next.js", "Laravel", "MySQL", "Tailwind"],
     liveUrl: "https://billboard-ad.vercel.app",
-    githubUrl: "https://github.com/hermelamezgebu/billboard",
+    githubUrl: "https://github.com/Hermela-Mezgebu/Billboard",
   },
   {
     title: "Restaurant Management System",
@@ -145,16 +145,16 @@ export const projects: Project[] = [
       "Restaurant operations and reservation management system.",
     image: "/projects/restaurant.png",
     technologies: ["React", "Node.js", "MongoDB", "Tailwind"],
-    liveUrl: "https://restaurant-mgmt.vercel.app",
-    githubUrl: "https://github.com/hermelamezgebu/restaurant",
+    liveUrl: "https://github.com/Hermela-Mezgebu/Restaurant-Reservation-Table-Management-System",
+    githubUrl: "https://github.com/Hermela-Mezgebu/restaurant",
   },
   {
     title: "E-Commerce Website",
     description: "Modern online shopping platform.",
     image: "/projects/ecommerce.png",
     technologies: ["Next.js", "TypeScript", "Prisma", "Stripe"],
-    liveUrl: "https://ecommerce-demo.vercel.app",
-    githubUrl: "https://github.com/hermelamezgebu/ecommerce",
+    liveUrl: "https://github.com/Hermela-Mezgebu/ecommerce",
+    githubUrl: "https://github.com/Hermela-Mezgebu/ecommerce",
   },
   {
 
@@ -170,7 +170,7 @@ export const projects: Project[] = [
 
   liveUrl: "https://coffee-shop-chi-five.vercel.app",
 
-  githubUrl: "https://github.com/hermelamezgebu/coffee-shop",
+  githubUrl: "https://github.com/Hermela-Mezgebu/coffee-shop",
 
 },                                         
  {
@@ -187,7 +187,7 @@ export const projects: Project[] = [
 
   liveUrl: "https://movie-app-tan-psi.vercel.app",
 
-  githubUrl: "https://github.com/hermelamezgebu/movie-app",
+  githubUrl: "https://github.com/Hermela-Mezgebu/movie-app",
 
 },
   {
@@ -197,7 +197,7 @@ export const projects: Project[] = [
     image: "/projects/ethioculture.png",
     technologies: ["Next.js", "AI", "TypeScript", "Tailwind"],
     liveUrl: "https://ethioculture.vercel.app",
-    githubUrl: "https://github.com/hermelamezgebu/ethioculture",
+    githubUrl: "https://github.com/Hermela-Mezgebu/ethioculture",
   },
 ];
 
