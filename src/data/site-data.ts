@@ -114,22 +114,6 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Hermela-Mezgebu/GuzoET",
   },
 
-{
-  title: "Escrow ET – Ethiopian Escrow Payment Platform",
-  description:
-    "An API-driven escrow payment platform designed to build trust in Ethiopian e-commerce by protecting buyer-seller transactions. Developed as part of INSA Cyber Talent Center Summer Camp, Group 6, featuring Chapa sandbox payment integration, QR/PIN delivery verification, double-entry ledger, and dispute resolution.",
-  image: "/projects/escrow-et.png",
-  technologies: [
-    "React",
-    "Django REST Framework",
-    "Flutter",
-    "Chapa API",
-    "SQLite"
-  ],
-  liveUrl: "https://github.com/sudik2005/Escrow-ET",
-  githubUrl: "https://github.com/sudik2005/Escrow-ET",
-},
-
   {
     title: "Billboard Advertisement Booking Platform",
     description:
@@ -148,6 +132,22 @@ export const projects: Project[] = [
     liveUrl: "https://github.com/Hermela-Mezgebu/Restaurant-Reservation-Table-Management-System",
     githubUrl: "https://github.com/Hermela-Mezgebu/restaurant",
   },
+
+  {
+  title: "Escrow ET – Ethiopian Escrow Payment Platform",
+  description:
+    "An API-driven escrow payment platform designed to build trust in Ethiopian e-commerce by protecting buyer-seller transactions. Developed as part of INSA Cyber Talent Center Summer Camp, Group 6, featuring Chapa sandbox payment integration, QR/PIN delivery verification, double-entry ledger, and dispute resolution.",
+  image: "/projects/escrow-et.png",
+  technologies: [
+    "React",
+    "Django REST Framework",
+    "Flutter",
+    "Chapa API",
+    "SQLite"
+  ],
+  liveUrl: "https://github.com/sudik2005/Escrow-ET",
+  githubUrl: "https://github.com/sudik2005/Escrow-ET",
+},
   {
     title: "E-Commerce Website",
     description: "Modern online shopping platform.",
