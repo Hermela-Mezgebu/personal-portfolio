@@ -120,42 +120,20 @@ export const projects: Project[] = [
       "Advertisement booking platform connecting billboard owners and advertisers.",
     image: "/projects/billboard.png",
     technologies: ["Next.js", "Laravel", "MySQL", "Tailwind"],
-    liveUrl: "https://billboard-ad.vercel.app",
+    liveUrl: "https://billboard-ashy.vercel.app/",
     githubUrl: "https://github.com/Hermela-Mezgebu/Billboard",
   },
   {
-    title: "Restaurant Management System",
+    title: "Restaurant Reservation and Table Management System",
     description:
       "Restaurant operations and reservation management system.",
     image: "/projects/restaurant.png",
     technologies: ["React", "Node.js", "MongoDB", "Tailwind"],
-    liveUrl: "https://github.com/Hermela-Mezgebu/Restaurant-Reservation-Table-Management-System",
+    liveUrl: "https://restaurant-nine-swart.vercel.app/",
     githubUrl: "https://github.com/Hermela-Mezgebu/restaurant",
   },
 
-  {
-  title: "Escrow ET – Ethiopian Escrow Payment Platform",
-  description:
-    "An API-driven escrow payment platform designed to build trust in Ethiopian e-commerce by protecting buyer-seller transactions. Developed as part of INSA Cyber Talent Center Summer Camp, Group 6, featuring Chapa sandbox payment integration, QR/PIN delivery verification, double-entry ledger, and dispute resolution.",
-  image: "/projects/escrow-et.png",
-  technologies: [
-    "React",
-    "Django REST Framework",
-    "Flutter",
-    "Chapa API",
-    "SQLite"
-  ],
-  liveUrl: "https://github.com/sudik2005/Escrow-ET",
-  githubUrl: "https://github.com/sudik2005/Escrow-ET",
-},
-  {
-    title: "E-Commerce Website",
-    description: "Modern online shopping platform.",
-    image: "/projects/ecommerce.png",
-    technologies: ["Next.js", "TypeScript", "Prisma", "Stripe"],
-    liveUrl: "https://github.com/Hermela-Mezgebu/ecommerce",
-    githubUrl: "https://github.com/Hermela-Mezgebu/ecommerce",
-  },
+
   {
 
   title: "Coffee Shop Website",
@@ -190,15 +168,31 @@ export const projects: Project[] = [
   githubUrl: "https://github.com/Hermela-Mezgebu/movie-app",
 
 },
+
+{
+  title: "Escrow ET – Ethiopian Escrow Payment Platform",
+  description:
+    "An API-driven escrow payment platform designed to build trust in Ethiopian e-commerce by protecting buyer-seller transactions. Developed as part of INSA Cyber Talent Center Summer Camp, Group 6, featuring Chapa sandbox payment integration, QR/PIN delivery verification, double-entry ledger, and dispute resolution.",
+  image: "", // Add screenshot at /public/projects/escrow-et.png then set "/projects/escrow-et.png"
+  technologies: [
+    "React",
+    "Django REST Framework",
+    "Flutter",
+    "Chapa API",
+    "SQLite"
+  ],
+  liveUrl: "https://github.com/sudik2005/Escrow-ET",
+  githubUrl: "https://github.com/sudik2005/Escrow-ET",
+},
   {
-    title: "EthioCulture",
-    description:
-      "AI-powered platform preserving Ethiopian cultural heritage through interactive experiences.",
-    image: "/projects/ethioculture.png",
-    technologies: ["Next.js", "AI", "TypeScript", "Tailwind"],
-    liveUrl: "https://ethioculture.vercel.app",
-    githubUrl: "https://github.com/Hermela-Mezgebu/ethioculture",
+    title: "E-Commerce Website",
+    description: "Modern online shopping platform.",
+    image: "", // Add screenshot at /public/projects/ecommerce.png then set "/projects/ecommerce.png"
+    technologies: ["Next.js", "TypeScript", "Prisma", "Stripe"],
+    liveUrl: "https://github.com/Hermela-Mezgebu/ecommerce",
+    githubUrl: "https://github.com/Hermela-Mezgebu/ecommerce",
   },
+
 ];
 
 export const experiences: Experience[] = [

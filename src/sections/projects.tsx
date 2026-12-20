@@ -17,18 +17,18 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.4, delay: (index % 6) * 0.1 }}
-      className="group relative"
+      className="group relative h-full"
     >
       <div className="absolute -inset-0.5 bg-teal/5 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity" />
-      <div className="relative rounded-2xl bg-card border border-border group-hover:border-teal/30 transition-all duration-300 overflow-hidden">
+      <div className="relative h-full flex flex-col rounded-2xl bg-card border border-border group-hover:border-teal/30 transition-all duration-300 overflow-hidden">
         <a
           href={project.liveUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="block relative overflow-hidden aspect-video"
+          className="block shrink-0 relative overflow-hidden aspect-video"
         >
           <div className="w-full h-full bg-gradient-to-br from-bg-secondary to-card flex items-center justify-center">
-            {!imgError ? (
+            {project.image && !imgError ? (
               <img
                 src={project.image}
                 alt={project.title}
@@ -51,14 +51,14 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             </span>
           </div>
         </a>
-        <div className="p-5">
-          <h3 className="text-lg font-semibold text-heading mb-2">
+        <div className="p-5 flex flex-col flex-1">
+          <h3 className="text-lg font-semibold text-heading mb-2 line-clamp-2 min-h-[3.5rem]">
             {project.title}
           </h3>
-          <p className="text-sm text-body mb-4 line-clamp-2">
+          <p className="text-sm text-body mb-4 line-clamp-2 min-h-[2.5rem]">
             {project.description}
           </p>
-          <div className="flex items-center justify-between">
+          <div className="mt-auto flex items-end justify-between gap-2">
             <div className="flex flex-wrap gap-2">
               {project.technologies.map((tech) => (
                 <span
@@ -73,7 +73,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 rounded-lg text-muted hover:text-teal hover:bg-teal/5 transition-all"
+              className="shrink-0 p-2 rounded-lg text-muted hover:text-teal hover:bg-teal/5 transition-all"
             >
               <GitBranch className="w-4 h-4" />
             </a>
@@ -146,7 +146,10 @@ export function ProjectsSection() {
           ))}
         </div>
 
-        <motion.div layout className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <motion.div
+          layout
+          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-fr"
+        >
           {filtered.map((project, i) => (
             <ProjectCard key={project.title} project={project} index={i} />
           ))}
